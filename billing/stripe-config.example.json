@@ -1,0 +1,26 @@
+{
+  "academy": "Julia & Scientific Computing Academy",
+  "slug": "julia-academy",
+  "mode": "prelaunch",
+  "currencies": {
+    "hu": "HUF",
+    "en": "USD",
+    "zh": "CNY"
+  },
+  "products": {
+    "pro_builder": {
+      "monthly_price_id": "price_julia-academy_pro_mo",
+      "annual_price_id": "price_julia-academy_pro_yr"
+    },
+    "team_academy": {
+      "monthly_price_id": "price_julia-academy_team_mo",
+      "annual_price_id": "price_julia-academy_team_yr",
+      "min_seats": 5
+    }
+  },
+  "promo_codes": [
+    "JULIALAUNCH25",
+    "BUDAPEST2026",
+    "NGDALLACCESS"
+  ]
+}
